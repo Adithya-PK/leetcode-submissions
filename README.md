@@ -48,6 +48,7 @@ My LeetCode Submissions
 | [0609-find-duplicate-file-in-system](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0609-find-duplicate-file-in-system/) | Medium |
 | [0611-valid-triangle-number](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0611-valid-triangle-number/) | Medium |
 | [0621-task-scheduler](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0621-task-scheduler/) | Medium |
+| [0624-maximum-distance-in-arrays](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0661-image-smoother](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0661-image-smoother/) | Easy |
@@ -306,6 +307,7 @@ My LeetCode Submissions
 | [0605-can-place-flowers](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0605-can-place-flowers/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0611-valid-triangle-number/) | Medium |
 | [0621-task-scheduler](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0621-task-scheduler/) | Medium |
+| [0624-maximum-distance-in-arrays](https://github.com/Adithya-PK/leetcode-submissions/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
